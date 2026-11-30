@@ -1,5 +1,8 @@
-{ pkgs, ... }:
+{ pkgs, config, ... }:
 
+let
+  copilotHome = "${config.xdg.configHome}/copilot";
+in
 {
   programs.gh = {
     enable = true;
@@ -17,4 +20,22 @@
 
     act
   ];
+
+  home.sessionVariables = {
+    "COPILOT_HOME" = copilotHome;
+  };
+
+
+  # GitHub Copilot App
+  launchd.agents.copilot-home-env = {
+    enable = true;
+    config = {
+      ProgramArguments = [
+        "/bin/sh"
+        "-c"
+        "launchctl setenv COPILOT_HOME '${copilotHome}'"
+      ];
+      RunAtLoad = true;
+    };
+  };
 }
