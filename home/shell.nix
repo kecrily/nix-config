@@ -4,13 +4,14 @@
   home.packages = with pkgs; [
     fish
 
-    alacritty
-
+    # Replace the outdated/BSD version of macOS
     less
-    ripgrep
-    bat
-    eza
+    dig
+
     hyperfine
+    ripgrep
+
+    alacritty
   ];
 
   home.file.".hushlogin".text = "";
@@ -39,6 +40,10 @@
   };
 
   programs.eza = {
+    enable = true;
+  };
+
+  programs.bat = {
     enable = true;
   };
 
