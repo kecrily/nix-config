@@ -2,7 +2,7 @@
 
 {
   nix = {
-    package = pkgs.lixPackageSets.stable.lix;
+    package = pkgs.lixPackageSets.lix_2_96.lix;
     settings = {
       trusted-users = [ "kecrily" ];
       substituters = [
@@ -38,7 +38,7 @@
 
     overlays = [
       (final: prev: {
-        inherit (prev.lixPackageSets.stable)
+        inherit (prev.lixPackageSets.lix_2_96)
           nixpkgs-review
           nix-direnv
           nix-eval-jobs
