@@ -49,7 +49,6 @@
     nil
 
     google-chrome
-    firefox
 
     gleam
 
