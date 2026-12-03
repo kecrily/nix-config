@@ -65,6 +65,10 @@
     enableGitIntegration = true;
   };
 
+  programs.jujutsu = {
+    enable = true;
+  };
+
   home.packages = with pkgs; [
     ghq
   ];
