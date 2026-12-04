@@ -1,24 +1,8 @@
 { pkgs, config, ... }:
 
 let
-  npmCorepack = pkgs.writeShellScriptBin "npm" ''
-    exec ${pkgs.corepack}/bin/corepack npm "$@"
-  '';
-
-  npxCorepack = pkgs.writeShellScriptBin "npx" ''
-    exec ${pkgs.corepack}/bin/corepack npx "$@"
-  '';
-
-  pnpmCorepack = pkgs.writeShellScriptBin "pnpm" ''
-    exec ${pkgs.corepack}/bin/corepack pnpm "$@"
-  '';
-
-  pnpxCorepack = pkgs.writeShellScriptBin "pnpx" ''
-    exec ${pkgs.corepack}/bin/corepack pnpx "$@"
-  '';
-
-  yarnCorepack = pkgs.writeShellScriptBin "yarn" ''
-    exec ${pkgs.corepack}/bin/corepack yarn "$@"
+  corepackBin = name: pkgs.writeShellScriptBin name ''
+    exec ${pkgs.corepack}/bin/corepack ${name} "$@"
   '';
 in
 {
@@ -27,11 +11,11 @@ in
     deno
     bun
 
-    (lib.hiPrio npmCorepack)
-    (lib.hiPrio npxCorepack)
-    pnpmCorepack
-    pnpxCorepack
-    yarnCorepack
+    (lib.hiPrio (corepackBin "npm"))
+    (lib.hiPrio (corepackBin "npx"))
+    (corepackBin "pnpm")
+    (corepackBin "pnpx")
+    (corepackBin "yarn")
   ];
 
   home.sessionVariables = {
