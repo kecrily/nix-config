@@ -1,9 +1,11 @@
 { pkgs, config, ... }:
 
 let
-  corepackBin = name: pkgs.writeShellScriptBin name ''
-    exec ${pkgs.corepack}/bin/corepack ${name} "$@"
-  '';
+  corepackBin =
+    name:
+    pkgs.writeShellScriptBin name ''
+      exec ${pkgs.corepack}/bin/corepack ${name} "$@"
+    '';
 in
 {
   home.packages = with pkgs; [

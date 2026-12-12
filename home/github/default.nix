@@ -25,7 +25,6 @@ in
     "COPILOT_HOME" = copilotHome;
   };
 
-
   # GitHub Copilot App
   launchd.agents.copilot-home-env = {
     enable = true;

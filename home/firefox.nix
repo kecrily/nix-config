@@ -1,7 +1,7 @@
 { pkgs, config, ... }:
 
 {
-  programs.firefox= {
+  programs.firefox = {
     enable = true;
     package = pkgs.firefox-bin;
     configPath = "${config.xdg.configHome}/mozilla/firefox";
