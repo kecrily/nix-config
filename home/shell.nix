@@ -57,4 +57,9 @@
       inline_height = 0;
     };
   };
+
+  home.sessionVariables = {
+    # https://donottrack.sh
+    "DO_NOT_TRACK" = 1;
+  };
 }
