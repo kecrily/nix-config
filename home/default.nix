@@ -25,10 +25,11 @@
     flake = "/etc/nix-darwin";
   };
 
+  programs.discord.enable = true;
+
   home.packages = with pkgs; [
     slack
     element-desktop
-    vesktop
     wechat
     qq
 
