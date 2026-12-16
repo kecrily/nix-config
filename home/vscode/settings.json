@@ -69,6 +69,7 @@
   "git.enableSmartCommit": true,
   "git.enableCommitSigning": true,
   "git.allowNoVerifyCommit": true,
+  "git.blame.editorDecoration.enabled": true,
   "diffEditor.ignoreTrimWhitespace": false,
   "diffEditor.experimental.showMoves": true,
   "diffEditor.hideUnchangedRegions.enabled": true,
