@@ -20,6 +20,7 @@
   "terminal.integrated.smoothScrolling": true,
 
   // Editor
+  "editor.fontSize": 14,
   "editor.tabSize": 2,
   "editor.formatOnType": true,
   "editor.formatOnPaste": true,
@@ -29,6 +30,7 @@
     "source.organizeImports": "never"
   },
   "editor.linkedEditing": true,
+  "editor.guides.bracketPairs": "active",
   "editor.inlayHints.enabled": "onUnlessPressed",
   "editor.wordSeparators": "`~@#$%^&*-=+\\|'\"_,./!?;:()[]{}<>，、。！？：；…—（）【】《》〈〉“”‘’「」『』",
   "editor.experimental.preferTreeSitter.css": true,
