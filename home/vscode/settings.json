@@ -36,6 +36,7 @@
   "editor.experimental.preferTreeSitter.regex": true,
   "editor.experimental.preferTreeSitter.typescript": true,
   "editor.experimentalGpuAcceleration": "on",
+  "editor.textMateWebAssembly": true,
   "files.insertFinalNewline": true,
   "files.eol": "\n",
   "files.autoGuessEncoding": true,
