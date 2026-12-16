@@ -81,6 +81,13 @@
   // Notebook
   "notebook.output.minimalErrorRendering": true,
 
+  // Chat
+  "chat.tools.compressOutput.enabled": true,
+  "chat.tools.terminal.outputDeltas": true,
+  "chat.tools.terminal.outputCompaction": true,
+  "chat.mcp.gallery.enabled": true,
+  "chat.useNestedAgentsMdFiles": true,
+
   // JavaScript & TypeScript
   "js/ts.preferences.preferTypeOnlyAutoImports": true,
   "js/ts.tsserver.experimental.enableProjectDiagnostics": true,
