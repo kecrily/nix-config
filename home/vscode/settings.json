@@ -73,7 +73,6 @@
   "diffEditor.experimental.showMoves": true,
   "diffEditor.hideUnchangedRegions.enabled": true,
   "diffEditor.experimental.useTrueInlineView": true,
-  "multiDiffEditor.experimental.fileList": true,
   "git.mergeEditor": true,
   "mergeEditor.diffAlgorithm": "advanced",
   "merge-conflict.autoNavigateNextConflict.enabled": true,
