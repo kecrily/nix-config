@@ -38,8 +38,6 @@
 
     duckdb
 
-    vim
-    neovim
     helix
     zed-editor
     lapce
