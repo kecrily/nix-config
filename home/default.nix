@@ -29,7 +29,6 @@
 
   home.packages = with pkgs; [
     slack
-    element-desktop
     wechat
     qq
 
