@@ -1,4 +1,4 @@
-{ inputs, ... }:
+{ inputs, pkgs, ... }:
 
 {
   system = {
@@ -28,9 +28,16 @@
     };
   };
 
+  users.knownUsers = [ "kecrily" ];
   users.users.kecrily = {
     home = "/Users/kecrily";
+    uid = 501;
+    shell = pkgs.fish;
   };
+
+  environment.shells = [ pkgs.fish ];
+
+  programs.fish.enable = true;
 
   environment = {
     pathsToLink = [ "/share/zsh" ];

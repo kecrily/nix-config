@@ -2,8 +2,6 @@
 
 {
   home.packages = with pkgs; [
-    fish
-
     # Replace the outdated/BSD version of macOS
     less
     dig
@@ -17,7 +15,14 @@
   home.file.".hushlogin".text = "";
   home.file.".zshenv".enable = false;
 
-  home.shell.enableZshIntegration = true;
+
+  programs.fish = {
+    enable = true;
+    interactiveShellInit = ''
+      set -U fish_greeting
+    '';
+  };
+
   programs.zsh = {
     enable = true;
     enableCompletion = true;
