@@ -10,6 +10,7 @@
 
       core = {
         autocrlf = "input";
+        fsmonitor = true;
       };
       init.defaultBranch = "main";
       commit = {
@@ -18,6 +19,11 @@
       };
       branch.sort = "-committerdate";
       tag.gpgSign = true;
+      fetch = {
+        prune = true;
+        followRemoteHEAD = "warn";
+        writeCommitGraph = true;
+      };
       pull.rebase = true;
       push = {
         default = "current";
@@ -41,7 +47,6 @@
       diff = {
         algorithm = "histogram";
         colorMoved = "plain";
-        compactionHeuristic = true;
       };
       status = {
         branch = true;
