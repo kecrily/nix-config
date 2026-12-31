@@ -1,7 +1,8 @@
 {
+  "$schema": "vscode://schemas/settings/user",
   // Style
   "window.density.layout": "compact",
-  "window.commandCenter": true,
+  "window.title": "${rootName}",
   "window.autoDetectColorScheme": true,
   "workbench.preferredLightColorTheme": "GitHub Light Default",
   "workbench.preferredDarkColorTheme": "GitHub Dark Default",
@@ -11,6 +12,7 @@
   "material-icon-theme.hidesExplorerArrows": true,
   "workbench.layoutControl.enabled": false,
   "workbench.commandPalette.experimental.suggestCommands": true,
+  "comments.thread.experimental.style": "floating",
 
   // Animation
   "editor.smoothScrolling": true,
@@ -46,8 +48,11 @@
   "files.dialog.defaultPath": "/Users/kecrily/desktop/project/github.com",
 
   // Explorer
-  "explorer.fileNesting.enabled": true,
+  "explorer.fileNesting.enabled": false, // Block by https://github.com/material-extensions/vscode-material-icon-theme/issues/3296
   "explorer.fileNesting.expand": false,
+
+  // Search
+  "search.experimental.useIgnoreFilesInFindFiles": true,
   "search.exclude": {
     "**/package-lock.json": true,
     "**/yarn.lock": true,
@@ -59,26 +64,30 @@
   },
 
   // Terminal
-  "terminal.integrated.suggest.enabled": true,
   "terminal.integrated.enableImages": true,
-  "terminal.integrated.rescaleOverlappingGlyphs": true,
   "terminal.integrated.fontLigatures.enabled": true,
+  "terminal.integrated.textBlinking": true,
+  "terminal.integrated.cursorBlinking": true,
+  "terminal.integrated.cursorStyle": "line",
 
   // Git
   "git.autofetch": true,
   "git.autoStash": true,
   "git.allowForcePush": true,
+  "git.pruneOnFetch": true,
   "git.enableSmartCommit": true,
   "git.enableCommitSigning": true,
   "git.allowNoVerifyCommit": true,
+  "git.untrackedChanges": "separate",
   "git.blame.editorDecoration.enabled": true,
+  "git.blame.ignoreWhitespace": true,
   "diffEditor.ignoreTrimWhitespace": false,
   "diffEditor.experimental.showMoves": true,
-  "diffEditor.hideUnchangedRegions.enabled": true,
   "diffEditor.experimental.useTrueInlineView": true,
   "git.mergeEditor": true,
-  "mergeEditor.diffAlgorithm": "advanced",
   "merge-conflict.autoNavigateNextConflict.enabled": true,
+  "git.terminalGitEditor": true,
+  "scm.structuralDiff.enabled": true,
 
   // Notebook
   "notebook.output.minimalErrorRendering": true,
@@ -89,11 +98,13 @@
   "chat.tools.terminal.outputCompaction": true,
   "chat.mcp.gallery.enabled": true,
   "chat.useNestedAgentsMdFiles": true,
+  "chat.agentHost.browserUse.enabled": true,
 
   // JavaScript & TypeScript
   "js/ts.preferences.preferTypeOnlyAutoImports": true,
   "js/ts.tsserver.experimental.enableProjectDiagnostics": true,
   "js/ts.implicitProjectConfig.checkJs": true,
+  "js/ts.inlayHints.propertyDeclarationTypes.enabled": true,
   "npm.enableRunFromFolder": true,
 
   // ESLint
@@ -116,14 +127,8 @@
   "markdown.validate.enabled": true,
   "markdown.updateLinksOnFileMove.enabled": "always",
   "markdown.preview.typographer": true,
-  "[markdown]": {
-    "editor.unicodeHighlight.ambiguousCharacters": false,
-    "editor.quickSuggestions": {
-      "comments": "off",
-      "strings": "off",
-      "other": "off"
-    }
-  },
+  "markdown.preview.markEditorSelection": true,
+  "markdown-mermaid.interactiveEditing.enabled": true,
 
   // Telemetry
   "update.mode": "none",
